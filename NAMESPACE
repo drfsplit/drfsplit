@@ -1,0 +1,8 @@
+useDynLib(drfsplit, .registration = TRUE)
+importFrom(TMB, MakeADFun, sdreport)
+importFrom(stats, nlminb, pnorm, qnorm, pchisq, p.adjust, dnorm, setNames, rnorm, runif, var, sd)
+export(drf_fit, drf_decompose, drf_test, design_check, simulate_drf,
+       read_icnale_gra, match_by_language, recode_ratings, assignment_from_data)
+S3method(print, drf_fit)
+S3method(summary, drf_fit)
+S3method(print, drf_design)

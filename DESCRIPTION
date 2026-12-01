@@ -1,0 +1,47 @@
+Package: drfsplit
+Type: Package
+Title: Separating Criterion DIF, Differential Rater Functioning, and
+        Rater-Writer Match Effects in Many-Facet Ratings
+Version: 0.1.0
+Authors@R: c(
+    person("Farida", role = c("aut", "cre"), email = "farida0022pasca.2023@student.uny.ac.id",
+           comment = c(ORCID = "0009-0006-7918-1781")),
+    person("Edi", "Istiyono", role = "aut", email = "edi_istiyono@uny.ac.id",
+           comment = c(ORCID = "0000-0001-6034-142X")),
+    person("Marzuki", role = "aut", email = "marzuki@uny.ac.id",
+           comment = c(ORCID = "0000-0002-5098-4744")),
+    person("Tri Zahra", "Ningsih", role = "aut", email = "trizahra.2023@student.uny.ac.id",
+           comment = c(ORCID = "0000-0002-2544-9627")),
+    person("Rona", "Romadhianti", role = "aut", email = "ronaromadhianti@gmail.com",
+           comment = c(ORCID = "0000-0003-3975-9906")))
+Description: In rater-mediated assessments, a group difference in ratings on a
+    criterion at a fixed level of examinee ability can arise from three sources:
+    the criterion itself functioning differently for the group (criterion DIF),
+    some raters treating the group differently (differential rater functioning,
+    DRF), or raters responding to writers who share their language or region
+    (a dyadic match effect). In sparse rating designs these sources are
+    confounded with rater assignment. 'drfsplit' fits a many-facet partial credit
+    model with fixed criterion DIF, a random rater-by-group DRF effect, and a
+    dyadic match effect by marginal maximum likelihood with the Laplace
+    approximation ('TMB'), and provides design_check(), which computes from a
+    rater assignment alone, before any rating takes place, whether the three
+    sources can be separated and how large a rater bias the design can detect.
+License: GPL (>= 3)
+URL: https://github.com/drfsplit/drfsplit
+BugReports: https://github.com/drfsplit/drfsplit/issues
+Encoding: UTF-8
+LazyData: true
+Depends: R (>= 4.1)
+Imports: TMB (>= 1.9.0), stats
+LinkingTo: TMB, RcppEigen
+Suggests: readxl, testthat (>= 3.0.0)
+Config/testthat/edition: 3
+Config/roxygen2/version: 8.1.0
+NeedsCompilation: yes
+Packaged: 2026-12-01 12:40:00 UTC; root
+Author: Farida [aut, cre] (<https://orcid.org/0009-0006-7918-1781>),
+  Edi Istiyono [aut] (<https://orcid.org/0000-0001-6034-142X>),
+  Marzuki [aut] (<https://orcid.org/0000-0002-5098-4744>),
+  Tri Zahra Ningsih [aut] (<https://orcid.org/0000-0002-2544-9627>),
+  Rona Romadhianti [aut] (<https://orcid.org/0000-0003-3975-9906>)
+Maintainer: Farida <farida0022pasca.2023@student.uny.ac.id>
